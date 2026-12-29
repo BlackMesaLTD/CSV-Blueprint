@@ -252,7 +252,7 @@
     "AppServiceManagement.CanadaEast": ["NSG"],
     "AppServiceManagement.CentralIndia": ["NSG"],
     "AppServiceManagement.CentralUS": ["NSG"],
-    "AppServiceManagement.CentralUSEUAP": ["API","FW","NSG","UDR"],
+    "AppServiceManagement.CentralUSEUAP": ["NSG"],
     "AppServiceManagement.ChileCentral": ["NSG"],
     "AppServiceManagement.DenmarkEast": ["NSG"],
     "AppServiceManagement.EastAsia": ["NSG"],
