@@ -77,7 +77,6 @@ abstract class AbstractRule
 
         if (\method_exists($this, 'validateRule')) { // TODO: Need to be removed
             try {
-                /** @phan-suppress-next-line PhanUndeclaredMethod */
                 $error = $this->validateRule($cellValue);
                 if ($error !== null) {
                     return new Error($this->ruleCode, $error, $this->columnNameId, $line);

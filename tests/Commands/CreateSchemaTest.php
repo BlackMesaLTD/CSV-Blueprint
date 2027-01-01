@@ -190,8 +190,8 @@ final class CreateSchemaTest extends TestCase
                   precision_max: 4
                 aggregate_rules:
                   is_unique: true
-                  sum: 4691.3235
-                  average: 469.13235
+                  sum: 4691.323500000001
+                  average: 469.13235000000014
                   count_empty: 0
                   count_not_empty: 10
                   count_distinct: 10
@@ -202,22 +202,22 @@ final class CreateSchemaTest extends TestCase
                   count_odd: 4
                   count_prime: 1
                   median: 2.24875
-                  contraharmonic_mean: 4982.9519578607
-                  root_mean_square: 1528.9421054861
+                  contraharmonic_mean: 4982.951957860711
+                  root_mean_square: 1528.9421054861093
                   trimean: 19.624375
-                  cubic_mean: 2239.5775672671
+                  cubic_mean: 2239.5775672671416
                   percentile:
                     - 95.0
-                    - 2709.48975
+                    - 2709.4897499999947
                   midhinge: 37.0
-                  mean_abs_dev: 871.21053
+                  mean_abs_dev: 871.2105300000001
                   median_abs_dev: 55.75125
-                  population_variance: 2117578.8001118
-                  sample_variance: 2352865.3334575
-                  stddev: 1533.9052556979
-                  stddev_pop: 1455.1902968725
-                  coef_of_var: 3.2696642124506
-                  interquartile_mean: 20.083083333333
+                  population_variance: 2117578.8001117758
+                  sample_variance: 2352865.3334575286
+                  stddev: 1533.9052556978636
+                  stddev_pop: 1455.190296872466
+                  coef_of_var: 3.2696642124506297
+                  interquartile_mean: 20.083083333333335
 
               - name: Birthday
                 example: '2000-01-01'
@@ -318,12 +318,12 @@ final class CreateSchemaTest extends TestCase
                   count_odd: 50
                   count_prime: 25
                   median: 50.5
-                  harmonic_mean: 19.277563597396
-                  geometric_mean: 37.992689344834
+                  harmonic_mean: 19.277563597396004
+                  geometric_mean: 37.992689344834325
                   contraharmonic_mean: 67.0
-                  root_mean_square: 58.167860541712
+                  root_mean_square: 58.16786054171152
                   trimean: 50.5
-                  cubic_mean: 63.415329314792
+                  cubic_mean: 63.41532931479238
                   percentile:
                     - 95.0
                     - 95.05
@@ -331,10 +331,10 @@ final class CreateSchemaTest extends TestCase
                   mean_abs_dev: 25.0
                   median_abs_dev: 25.0
                   population_variance: 833.25
-                  sample_variance: 841.66666666667
-                  stddev: 29.011491975882
-                  stddev_pop: 28.866070047722
-                  coef_of_var: 0.57448498962143
+                  sample_variance: 841.6666666666666
+                  stddev: 29.011491975882016
+                  stddev_pop: 28.86607004772212
+                  coef_of_var: 0.574484989621426
                   interquartile_mean: 50.5
 
               - name: bool
@@ -386,7 +386,7 @@ final class CreateSchemaTest extends TestCase
                 aggregate_rules:
                   is_unique: true
                   sum: 6403233.0
-                  average: 64679.121212121
+                  average: 64679.121212121216
                   count_empty: 1
                   count_not_empty: 99
                   count_distinct: 100
@@ -397,22 +397,22 @@ final class CreateSchemaTest extends TestCase
                   count_odd: 43
                   count_prime: 1
                   median: 105147.0
-                  contraharmonic_mean: 5340353.15157
-                  root_mean_square: 587715.36376543
+                  contraharmonic_mean: 5340353.151569996
+                  root_mean_square: 587715.363765428
                   trimean: 71988.0
-                  cubic_mean: 315109.55643787
+                  cubic_mean: 315109.5564378725
                   percentile:
                     - 95.0
-                    - 950071.4
+                    - 950071.3999999999
                   midhinge: 38829.0
-                  mean_abs_dev: 504394.33486379
+                  mean_abs_dev: 504394.33486378944
                   median_abs_dev: 518306.0
-                  population_variance: 341225960085.16
-                  sample_variance: 344707857637.05
-                  stddev: 587118.26546024
-                  stddev_pop: 584145.49564741
-                  coef_of_var: 9.0774001634119
-                  interquartile_mean: 97757.411764706
+                  population_variance: 341225960085.157
+                  sample_variance: 344707857637.0463
+                  stddev: 587118.2654602446
+                  stddev_pop: 584145.4956474089
+                  coef_of_var: 9.077400163411859
+                  interquartile_mean: 97757.41176470589
 
               - name: float
                 example: '-308500353777.664'
@@ -420,14 +420,14 @@ final class CreateSchemaTest extends TestCase
                   not_empty: true
                   is_trimmed: true
                   is_float: true
-                  num_min: -896172733707.06
-                  num_max: 863717712252.11
+                  num_min: -896172733707.0592
+                  num_max: 863717712252.1088
                   precision_min: 0
                   precision_max: 4
                 aggregate_rules:
                   is_unique: true
-                  sum: 3635608941913.7
-                  average: 36356089419.137
+                  sum: 3635608941913.699
+                  average: 36356089419.13699
                   count_empty: 0
                   count_not_empty: 100
                   count_distinct: 100
@@ -437,23 +437,23 @@ final class CreateSchemaTest extends TestCase
                   count_even: 47
                   count_odd: 53
                   count_prime: 2
-                  median: 101899613451.06
-                  contraharmonic_mean: 7566837074160.2
-                  root_mean_square: 524500338692.18
+                  median: 101899613451.0592
+                  contraharmonic_mean: 7566837074160.226
+                  root_mean_square: 524500338692.17865
                   trimean: 64806172753.92
-                  cubic_mean: 240360046201.43
+                  cubic_mean: 240360046201.43494
                   percentile:
                     - 95.0
-                    - 820969990730.55
-                  midhinge: 27712732056.781
-                  mean_abs_dev: 454713809094.37
-                  median_abs_dev: 459609185294.75
-                  population_variance: 2.7377884005036E+23
-                  sample_variance: 2.7654428287915E+23
-                  stddev: 525874778706.06
-                  stddev_pop: 523238798303.76
-                  coef_of_var: 14.464558402952
-                  interquartile_mean: 58474577243.668
+                    - 820969990730.5471
+                  midhinge: 27712732056.780792
+                  mean_abs_dev: 454713809094.3748
+                  median_abs_dev: 459609185294.7456
+                  population_variance: 2.7377884005035782E+23
+                  sample_variance: 2.765442828791493E+23
+                  stddev: 525874778706.06165
+                  stddev_pop: 523238798303.7552
+                  coef_of_var: 14.464558402952257
+                  interquartile_mean: 58474577243.668465
 
               - name: name/first
                 example: Emma
@@ -546,8 +546,8 @@ final class CreateSchemaTest extends TestCase
                   is_latitude: true
                 aggregate_rules:
                   is_unique: true
-                  sum: -1284.9367
-                  average: -12.849367
+                  sum: -1284.9367000000004
+                  average: -12.849367000000004
                   count_empty: 0
                   count_not_empty: 100
                   count_distinct: 100
@@ -557,22 +557,22 @@ final class CreateSchemaTest extends TestCase
                   count_even: 45
                   count_odd: 55
                   count_prime: 11
-                  median: -27.951455
-                  contraharmonic_mean: -232.802300062
-                  root_mean_square: 54.693346870901
-                  trimean: -18.87635375
+                  median: -27.951455000000003
+                  contraharmonic_mean: -232.80230006199568
+                  root_mean_square: 54.69334687090109
+                  trimean: -18.876353750000003
                   percentile:
                     - 95.0
                     - 71.4956695
-                  midhinge: -9.8012525
+                  midhinge: -9.801252500000004
                   mean_abs_dev: 46.68794256
                   median_abs_dev: 43.07734
-                  population_variance: 2826.25595964
-                  sample_variance: 2854.8039996364
-                  stddev: 53.430365894652
-                  stddev_pop: 53.162542825189
-                  coef_of_var: -4.1582099643237
-                  interquartile_mean: -17.8857418
+                  population_variance: 2826.2559596400197
+                  sample_variance: 2854.803999636383
+                  stddev: 53.43036589465192
+                  stddev_pop: 53.16254282518867
+                  coef_of_var: -4.1582099643236825
+                  interquartile_mean: -17.885741800000005
 
               - name: longitude
                 example: '-143.16108'
@@ -587,8 +587,8 @@ final class CreateSchemaTest extends TestCase
                   is_longitude: true
                 aggregate_rules:
                   is_unique: true
-                  sum: 0.97034000000008
-                  average: 0.0097034000000008
+                  sum: 0.9703400000000784
+                  average: 0.009703400000000783
                   count_empty: 0
                   count_not_empty: 100
                   count_distinct: 100
@@ -599,21 +599,21 @@ final class CreateSchemaTest extends TestCase
                   count_odd: 50
                   count_prime: 11
                   median: 7.67539
-                  contraharmonic_mean: 1118310.89382
-                  root_mean_square: 104.1701393255
-                  trimean: 1.65878625
+                  contraharmonic_mean: 1118310.8938199896
+                  root_mean_square: 104.17013932549847
+                  trimean: 1.6587862500000021
                   percentile:
                     - 95.0
                     - 147.490272
-                  midhinge: -4.3578175
-                  mean_abs_dev: 92.416126264
+                  midhinge: -4.357817499999996
+                  mean_abs_dev: 92.41612626400003
                   median_abs_dev: 91.86574
-                  population_variance: 10851.417832938
-                  sample_variance: 10961.028114079
-                  stddev: 104.69492878874
-                  stddev_pop: 104.17013887356
-                  coef_of_var: 10789.509737693
-                  interquartile_mean: 3.519376
+                  population_variance: 10851.41783293779
+                  sample_variance: 10961.028114078576
+                  stddev: 104.69492878873635
+                  stddev_pop: 104.17013887356487
+                  coef_of_var: 10789.509737692757
+                  interquartile_mean: 3.519376000000002
 
               - name: sentence
                 example: 'En afu emoharhin itu me rectoge gacoseh tob taug raf tet oh hettulob gom tafba no loka.'
@@ -697,23 +697,23 @@ final class CreateSchemaTest extends TestCase
                   count_odd: 7
                   count_prime: 3
                   median: 37.0
-                  harmonic_mean: 33.462225511451
-                  geometric_mean: 36.201994712361
-                  contraharmonic_mean: 44.464387464387
-                  root_mean_square: 41.642659750682
+                  harmonic_mean: 33.46222551145093
+                  geometric_mean: 36.20199471236072
+                  contraharmonic_mean: 44.464387464387464
+                  root_mean_square: 41.64265975068248
                   trimean: 38.25
-                  cubic_mean: 44.006254850006
+                  cubic_mean: 44.006254850005675
                   percentile:
                     - 95.0
                     - 61.0
                   midhinge: 39.5
-                  mean_abs_dev: 12.222222222222
+                  mean_abs_dev: 12.222222222222221
                   median_abs_dev: 14.0
-                  population_variance: 213.11111111111
+                  population_variance: 213.11111111111111
                   sample_variance: 239.75
-                  stddev: 15.483862567202
-                  stddev_pop: 14.598325626972
-                  coef_of_var: 0.39702211710774
+                  stddev: 15.483862567202022
+                  stddev_pop: 14.598325626972127
+                  coef_of_var: 0.39702211710774415
                   interquartile_mean: 38.2
 
               - name: alpha
@@ -824,8 +824,8 @@ final class CreateSchemaTest extends TestCase
                   hash: fnv164
                 aggregate_rules:
                   is_unique: true
-                  sum: 4.7851093199549E+16
-                  average: 5.3167881332832E+15
+                  sum: 47851093199548740.0
+                  average: 5316788133283193.0
                   count_empty: 0
                   count_not_empty: 9
                   count_distinct: 9
@@ -835,25 +835,25 @@ final class CreateSchemaTest extends TestCase
                   count_even: 3
                   count_odd: 6
                   count_prime: 0
-                  median: 5.6103407100727E+15
-                  harmonic_mean: 5.1097621752616E+15
-                  geometric_mean: 5.2174852015907E+15
-                  contraharmonic_mean: 5.4970701323939E+15
-                  root_mean_square: 5.4061776929488E+15
-                  trimean: 5.482533685771E+15
-                  cubic_mean: 5.4853075018016E+15
+                  median: 5610340710072654.0
+                  harmonic_mean: 5109762175261609.0
+                  geometric_mean: 5217485201590668.0
+                  contraharmonic_mean: 5497070132393882.0
+                  root_mean_square: 5406177692948805.0
+                  trimean: 5482533685770969.0
+                  cubic_mean: 5485307501801621.0
                   percentile:
                     - 95.0
-                    - 6.3256972416712E+15
-                  midhinge: 5.3547266614693E+15
-                  mean_abs_dev: 8.6808283080749E+14
-                  median_abs_dev: 7.0684556242219E+14
-                  population_variance: 9.5852119351627E+29
-                  sample_variance: 1.0783363427058E+30
-                  stddev: 1.0384297485655E+15
-                  stddev_pop: 9.7904095599534E+14
-                  coef_of_var: 0.19531147800773
-                  interquartile_mean: 5.5344308670268E+15
+                    - 6325697241671181.0
+                  midhinge: 5354726661469284.0
+                  mean_abs_dev: 868082830807488.4
+                  median_abs_dev: 706845562422193.0
+                  population_variance: 9.585211935162731E+29
+                  sample_variance: 1.0783363427058072E+30
+                  stddev: 1038429748565499.9
+                  stddev_pop: 979040955995342.0
+                  coef_of_var: 0.19531147800772994
+                  interquartile_mean: 5534430867026821.0
 
               - name: date
                 example: 09/06/1970
@@ -934,23 +934,23 @@ final class CreateSchemaTest extends TestCase
                   count_odd: 5
                   count_prime: 0
                   median: 20861005.0
-                  harmonic_mean: 20759968.815941
-                  geometric_mean: 20761447.424545
-                  contraharmonic_mean: 20765887.993467
-                  root_mean_square: 20764407.443954
+                  harmonic_mean: 20759968.815940693
+                  geometric_mean: 20761447.424544994
+                  contraharmonic_mean: 20765887.993467163
+                  root_mean_square: 20764407.443954073
                   trimean: 20790797.5
-                  cubic_mean: 20765888.658225
+                  cubic_mean: 20765888.6582252
                   percentile:
                     - 95.0
                     - 21102320.2
                   midhinge: 20720590.0
-                  mean_abs_dev: 217562.44444444
+                  mean_abs_dev: 217562.44444444444
                   median_abs_dev: 229997.0
-                  population_variance: 61478891206.222
+                  population_variance: 61478891206.22222
                   sample_variance: 69163752607.0
-                  stddev: 262990.02377847
-                  stddev_pop: 247949.37226422
-                  coef_of_var: 0.012666327044278
+                  stddev: 262990.0237784696
+                  stddev_pop: 247949.37226422297
+                  coef_of_var: 0.012666327044277986
                   interquartile_mean: 20774949.2
 
               - name: digit
@@ -963,8 +963,8 @@ final class CreateSchemaTest extends TestCase
                   num_max: 9606682456230854
                 aggregate_rules:
                   is_unique: true
-                  sum: 1.157456389034E+16
-                  average: 1.2860626544823E+15
+                  sum: 11574563890340428.0
+                  average: 1286062654482269.8
                   count_empty: 0
                   count_not_empty: 9
                   count_distinct: 9
@@ -975,23 +975,23 @@ final class CreateSchemaTest extends TestCase
                   count_odd: 4
                   count_prime: 0
                   median: 29324792.0
-                  harmonic_mean: 751106.74589387
-                  geometric_mean: 1690917368.0455
-                  contraharmonic_mean: 8.3070044557824E+15
-                  root_mean_square: 3.268536094523E+15
-                  trimean: 2.4598518463029E+14
-                  cubic_mean: 4.6315503479153E+15
+                  harmonic_mean: 751106.7458938714
+                  geometric_mean: 1690917368.0454924
+                  contraharmonic_mean: 8307004455782352.0
+                  root_mean_square: 3268536094522973.5
+                  trimean: 245985184630285.12
+                  cubic_mean: 4631550347915265.0
                   percentile:
                     - 95.0
-                    - 6.5500474608088E+15
-                  midhinge: 4.9197033993578E+14
-                  mean_abs_dev: 1.9999226922094E+15
+                    - 6550047460808846.0
+                  midhinge: 491970339935778.25
+                  mean_abs_dev: 1999922692209367.8
                   median_abs_dev: 28473547.0
-                  population_variance: 9.0293710499455E+30
-                  sample_variance: 1.0158042431189E+31
-                  stddev: 3.1871684033306E+15
-                  stddev_pop: 3.0048911877047E+15
-                  coef_of_var: 2.4782372711177
+                  population_variance: 9.029371049945512E+30
+                  sample_variance: 1.01580424311887E+31
+                  stddev: 3187168403330564.5
+                  stddev_pop: 3004891187704725.0
+                  coef_of_var: 2.47823727111773
                   interquartile_mean: 557293097095.8
 
               - name: digit(5)
@@ -1006,7 +1006,7 @@ final class CreateSchemaTest extends TestCase
                 aggregate_rules:
                   is_unique: true
                   sum: 292325.0
-                  average: 32480.555555556
+                  average: 32480.555555555555
                   count_empty: 0
                   count_not_empty: 9
                   count_distinct: 9
@@ -1017,23 +1017,23 @@ final class CreateSchemaTest extends TestCase
                   count_odd: 3
                   count_prime: 1
                   median: 28871.0
-                  harmonic_mean: 19080.515562922
-                  geometric_mean: 25302.751943673
-                  contraharmonic_mean: 46309.854288891
-                  root_mean_square: 38783.62792468
+                  harmonic_mean: 19080.515562921828
+                  geometric_mean: 25302.751943673302
+                  contraharmonic_mean: 46309.85428889079
+                  root_mean_square: 38783.627924679764
                   trimean: 30735.0
-                  cubic_mean: 43727.001837069
+                  cubic_mean: 43727.001837068776
                   percentile:
                     - 95.0
                     - 66573.4
                   midhinge: 32599.0
-                  mean_abs_dev: 17934.962962963
+                  mean_abs_dev: 17934.962962962964
                   median_abs_dev: 19187.0
-                  population_variance: 449183305.80247
-                  sample_variance: 505331219.02778
-                  stddev: 22479.573372904
-                  stddev_pop: 21193.945026881
-                  coef_of_var: 0.6920932535915
+                  population_variance: 449183305.8024691
+                  sample_variance: 505331219.02777773
+                  stddev: 22479.573372904073
+                  stddev_pop: 21193.94502688136
+                  coef_of_var: 0.6920932535915049
                   interquartile_mean: 29175.2
 
               - name: dollar
@@ -1105,8 +1105,8 @@ final class CreateSchemaTest extends TestCase
                   precision_max: 4
                 aggregate_rules:
                   is_unique: true
-                  sum: -2501755164164.1
-                  average: -277972796018.23
+                  sum: -2501755164164.0996
+                  average: -277972796018.2333
                   count_empty: 0
                   count_not_empty: 9
                   count_distinct: 9
@@ -1116,22 +1116,22 @@ final class CreateSchemaTest extends TestCase
                   count_even: 5
                   count_odd: 4
                   count_prime: 0
-                  median: -387096037346.51
-                  contraharmonic_mean: -958859420983.89
-                  root_mean_square: 516272054482.24
-                  trimean: -373661706433.33
+                  median: -387096037346.5088
+                  contraharmonic_mean: -958859420983.8942
+                  root_mean_square: 516272054482.24414
+                  trimean: -373661706433.3312
                   percentile:
                     - 95.0
-                    - 451166864953.83
-                  midhinge: -360227375520.15
-                  mean_abs_dev: 344129861871.53
-                  median_abs_dev: 242570025867.67
-                  population_variance: 1.8926795891312E+23
-                  sample_variance: 2.1292645377726E+23
-                  stddev: 461439545094.76
-                  stddev_pop: 435049375258.86
-                  coef_of_var: -1.6600169214562
-                  interquartile_mean: -361059143898.89
+                    - 451166864953.8324
+                  midhinge: -360227375520.15356
+                  mean_abs_dev: 344129861871.52936
+                  median_abs_dev: 242570025867.67358
+                  population_variance: 1.8926795891312306E+23
+                  sample_variance: 2.1292645377726343E+23
+                  stddev: 461439545094.7648
+                  stddev_pop: 435049375258.85846
+                  coef_of_var: -1.6600169214562177
+                  interquartile_mean: -361059143898.8902
 
               - name: gender
                 example: Male
@@ -1174,7 +1174,7 @@ final class CreateSchemaTest extends TestCase
                 aggregate_rules:
                   is_unique: true
                   sum: -1344247.0
-                  average: -149360.77777778
+                  average: -149360.77777777778
                   count_empty: 0
                   count_not_empty: 9
                   count_distinct: 9
@@ -1185,21 +1185,21 @@ final class CreateSchemaTest extends TestCase
                   count_odd: 5
                   count_prime: 0
                   median: -489624.0
-                  contraharmonic_mean: -2810514.2669621
-                  root_mean_square: 647904.77453789
+                  contraharmonic_mean: -2810514.2669620984
+                  root_mean_square: 647904.7745378945
                   trimean: -265329.5
-                  cubic_mean: 150696.17500519
+                  cubic_mean: 150696.17500519252
                   percentile:
                     - 95.0
-                    - 881943.8
+                    - 881943.7999999999
                   midhinge: -41035.0
-                  mean_abs_dev: 568931.40740741
+                  mean_abs_dev: 568931.4074074074
                   median_abs_dev: 223258.0
-                  population_variance: 397471954930.62
-                  sample_variance: 447155949296.94
-                  stddev: 668697.2029977
-                  stddev_pop: 630453.76906687
-                  coef_of_var: -4.477060262719
+                  population_variance: 397471954930.61725
+                  sample_variance: 447155949296.9444
+                  stddev: 668697.2029976979
+                  stddev_pop: 630453.769066866
+                  coef_of_var: -4.477060262719039
                   interquartile_mean: -324923.6
 
               - name: last
@@ -1230,8 +1230,8 @@ final class CreateSchemaTest extends TestCase
                   is_latitude: true
                 aggregate_rules:
                   is_unique: true
-                  sum: -179.9603
-                  average: -19.995588888889
+                  sum: -179.96029999999996
+                  average: -19.995588888888886
                   count_empty: 0
                   count_not_empty: 9
                   count_distinct: 9
@@ -1242,20 +1242,20 @@ final class CreateSchemaTest extends TestCase
                   count_odd: 4
                   count_prime: 2
                   median: -46.06264
-                  contraharmonic_mean: -129.79496537452
-                  root_mean_square: 50.944349710998
+                  contraharmonic_mean: -129.79496537451877
+                  root_mean_square: 50.944349710997834
                   trimean: -28.2017425
                   percentile:
                     - 95.0
                     - 61.384794
                   midhinge: -10.340845
-                  mean_abs_dev: 41.20987037037
-                  median_abs_dev: 8.20801
-                  population_variance: 2195.503192463
-                  sample_variance: 2469.9410915209
-                  stddev: 49.698501904191
-                  stddev_pop: 46.856196948355
-                  coef_of_var: -2.4854732801497
+                  mean_abs_dev: 41.209870370370375
+                  median_abs_dev: 8.208010000000002
+                  population_variance: 2195.5031924629875
+                  sample_variance: 2469.941091520861
+                  stddev: 49.69850190419084
+                  stddev_pop: 46.85619694835452
+                  coef_of_var: -2.485473280149664
                   interquartile_mean: -36.49114
 
               - name: longitude
@@ -1272,7 +1272,7 @@ final class CreateSchemaTest extends TestCase
                 aggregate_rules:
                   is_unique: true
                   sum: 508.54174
-                  average: 56.504637777778
+                  average: 56.50463777777778
                   count_empty: 0
                   count_not_empty: 9
                   count_distinct: 9
@@ -1283,21 +1283,21 @@ final class CreateSchemaTest extends TestCase
                   count_odd: 3
                   count_prime: 0
                   median: 95.86442
-                  contraharmonic_mean: 182.74070763348
-                  root_mean_square: 101.61543924072
+                  contraharmonic_mean: 182.74070763347527
+                  root_mean_square: 101.61543924071928
                   trimean: 69.0410525
-                  cubic_mean: 94.198456106845
+                  cubic_mean: 94.19845610684484
                   percentile:
                     - 95.0
-                    - 127.170746
+                    - 127.17074600000001
                   midhinge: 42.217685
-                  mean_abs_dev: 74.86926962963
-                  median_abs_dev: 23.16747
-                  population_variance: 7132.9234016864
-                  sample_variance: 8024.5388268972
-                  stddev: 89.57979028161
-                  stddev_pop: 84.456636220527
-                  coef_of_var: 1.5853528808363
+                  mean_abs_dev: 74.86926962962963
+                  median_abs_dev: 23.16747000000001
+                  population_variance: 7132.923401686439
+                  sample_variance: 8024.538826897244
+                  stddev: 89.57979028161009
+                  stddev_pop: 84.45663622052703
+                  coef_of_var: 1.5853528808362727
                   interquartile_mean: 86.477182
 
               - name: mi
@@ -1342,8 +1342,8 @@ final class CreateSchemaTest extends TestCase
                   is_even: true
                 aggregate_rules:
                   is_unique: true
-                  sum: 4.242884063658E+16
-                  average: 4.7143156262866E+15
+                  sum: 42428840636579840.0
+                  average: 4714315626286649.0
                   count_empty: 0
                   count_not_empty: 9
                   count_distinct: 9
@@ -1353,25 +1353,25 @@ final class CreateSchemaTest extends TestCase
                   count_even: 9
                   count_odd: 0
                   count_prime: 0
-                  median: 4.4618597867192E+15
-                  harmonic_mean: 1.3937078474242E+15
-                  geometric_mean: 3.1667759728973E+15
-                  contraharmonic_mean: 6.4723050764903E+15
-                  root_mean_square: 5.5238110901978E+15
-                  trimean: 4.5020178735432E+15
-                  cubic_mean: 6.0185922254176E+15
+                  median: 4461859786719232.0
+                  harmonic_mean: 1393707847424211.2
+                  geometric_mean: 3166775972897324.0
+                  contraharmonic_mean: 6472305076490313.0
+                  root_mean_square: 5523811090197843.0
+                  trimean: 4502017873543168.0
+                  cubic_mean: 6018592225417645.0
                   percentile:
                     - 95.0
-                    - 8.5134163241337E+15
-                  midhinge: 4.5421759603671E+15
-                  mean_abs_dev: 2.4510460400148E+15
-                  median_abs_dev: 2.5017812758036E+15
-                  population_variance: 8.2877171359422E+30
-                  sample_variance: 9.323681777935E+30
-                  stddev: 3.0534704481843E+15
-                  stddev_pop: 2.8788395467518E+15
-                  coef_of_var: 0.6477017429971
-                  interquartile_mean: 4.9191730590777E+15
+                    - 8513416324133683.0
+                  midhinge: 4542175960367104.0
+                  mean_abs_dev: 2451046040014797.5
+                  median_abs_dev: 2501781275803648.0
+                  population_variance: 8.287717135942211E+30
+                  sample_variance: 9.323681777934987E+30
+                  stddev: 3053470448184326.0
+                  stddev_pop: 2878839546751817.5
+                  coef_of_var: 0.6477017429970996
+                  interquartile_mean: 4919173059077734.0
 
               - name: natural(5)
                 example: '5'
@@ -1392,7 +1392,7 @@ final class CreateSchemaTest extends TestCase
                   is_latitude: true
                 aggregate_rules:
                   sum: 23.0
-                  average: 2.5555555555556
+                  average: 2.5555555555555554
                   count_empty: 0
                   count_not_empty: 9
                   count_distinct: 5
@@ -1404,21 +1404,21 @@ final class CreateSchemaTest extends TestCase
                   count_prime: 6
                   median: 2.0
                   geometric_mean: 0.0
-                  contraharmonic_mean: 4.0434782608696
-                  root_mean_square: 3.2145502536643
+                  contraharmonic_mean: 4.043478260869565
+                  root_mean_square: 3.2145502536643185
                   trimean: 2.375
-                  cubic_mean: 3.5974146961893
+                  cubic_mean: 3.5974146961893165
                   percentile:
                     - 95.0
                     - 5.0
                   midhinge: 2.75
-                  mean_abs_dev: 1.7283950617284
+                  mean_abs_dev: 1.728395061728395
                   median_abs_dev: 2.0
-                  population_variance: 3.8024691358025
-                  sample_variance: 4.2777777777778
-                  stddev: 2.0682789409985
-                  stddev_pop: 1.9499920860871
-                  coef_of_var: 0.80932654212984
+                  population_variance: 3.802469135802469
+                  sample_variance: 4.277777777777778
+                  stddev: 2.068278940998476
+                  stddev_pop: 1.9499920860871383
+                  coef_of_var: 0.8093265421298385
                   interquartile_mean: 2.6
 
               - name: paragraph
@@ -1534,23 +1534,23 @@ final class CreateSchemaTest extends TestCase
                   count_odd: 5
                   count_prime: 4
                   median: 5.0
-                  harmonic_mean: 3.1813718614111
-                  geometric_mean: 4.1471662743969
-                  contraharmonic_mean: 6.3333333333333
-                  root_mean_square: 5.6273143387114
+                  harmonic_mean: 3.181371861411138
+                  geometric_mean: 4.1471662743969135
+                  contraharmonic_mean: 6.333333333333333
+                  root_mean_square: 5.627314338711377
                   trimean: 5.0
-                  cubic_mean: 6.0822019955734
+                  cubic_mean: 6.082201995573399
                   percentile:
                     - 95.0
                     - 8.6
                   midhinge: 5.0
-                  mean_abs_dev: 2.2222222222222
+                  mean_abs_dev: 2.2222222222222223
                   median_abs_dev: 2.0
-                  population_variance: 6.6666666666667
+                  population_variance: 6.666666666666667
                   sample_variance: 7.5
-                  stddev: 2.7386127875258
-                  stddev_pop: 2.5819888974716
-                  coef_of_var: 0.54772255750517
+                  stddev: 2.7386127875258306
+                  stddev_pop: 2.581988897471611
+                  coef_of_var: 0.5477225575051661
                   interquartile_mean: 5.0
 
               - name: seq(50)
@@ -1581,23 +1581,23 @@ final class CreateSchemaTest extends TestCase
                   count_odd: 4
                   count_prime: 1
                   median: 54.0
-                  harmonic_mean: 53.876325145744
-                  geometric_mean: 53.938181724003
-                  contraharmonic_mean: 54.123456790123
-                  root_mean_square: 54.061693153902
+                  harmonic_mean: 53.87632514574434
+                  geometric_mean: 53.93818172400285
+                  contraharmonic_mean: 54.123456790123456
+                  root_mean_square: 54.06169315390211
                   trimean: 54.0
-                  cubic_mean: 54.123175609256
+                  cubic_mean: 54.12317560925642
                   percentile:
                     - 95.0
                     - 57.6
                   midhinge: 54.0
-                  mean_abs_dev: 2.2222222222222
+                  mean_abs_dev: 2.2222222222222223
                   median_abs_dev: 2.0
-                  population_variance: 6.6666666666667
+                  population_variance: 6.666666666666667
                   sample_variance: 7.5
-                  stddev: 2.7386127875258
-                  stddev_pop: 2.5819888974716
-                  coef_of_var: 0.050715051620849
+                  stddev: 2.7386127875258306
+                  stddev_pop: 2.581988897471611
+                  coef_of_var: 0.05071505162084872
                   interquartile_mean: 54.0
 
               - name: sentence
@@ -1720,7 +1720,7 @@ final class CreateSchemaTest extends TestCase
                 aggregate_rules:
                   is_unique: true
                   sum: 445283.0
-                  average: 49475.888888889
+                  average: 49475.88888888889
                   count_empty: 0
                   count_not_empty: 9
                   count_distinct: 9
@@ -1731,23 +1731,23 @@ final class CreateSchemaTest extends TestCase
                   count_odd: 3
                   count_prime: 2
                   median: 49018.0
-                  harmonic_mean: 42726.801331982
-                  geometric_mean: 46104.095749062
-                  contraharmonic_mean: 55693.488300699
-                  root_mean_square: 52492.712246559
+                  harmonic_mean: 42726.801331982395
+                  geometric_mean: 46104.09574906215
+                  contraharmonic_mean: 55693.48830069866
+                  root_mean_square: 52492.71224655857
                   trimean: 48800.125
-                  cubic_mean: 55004.957790006
+                  cubic_mean: 55004.95779000642
                   percentile:
                     - 95.0
                     - 71482.4
                   midhinge: 48582.25
-                  mean_abs_dev: 15391.432098765
+                  mean_abs_dev: 15391.43209876543
                   median_abs_dev: 20579.0
-                  population_variance: 307621257.65432
-                  sample_variance: 346073914.86111
-                  stddev: 18603.061975414
-                  stddev_pop: 17539.135031532
-                  coef_of_var: 0.37600258213031
+                  population_variance: 307621257.65432096
+                  sample_variance: 346073914.8611111
+                  stddev: 18603.061975414454
+                  stddev_pop: 17539.135031532227
+                  coef_of_var: 0.3760025821303083
                   interquartile_mean: 49527.6
 
               - name: zip9
@@ -1865,11 +1865,11 @@ final class CreateSchemaTest extends TestCase
                   count_prime: 0
                   median: 4825.185
                   harmonic_mean: 4825.185
-                  geometric_mean: 4825.185
+                  geometric_mean: 4825.184999999998
                   contraharmonic_mean: 4825.185
                   root_mean_square: 4825.185
                   trimean: 4825.185
-                  cubic_mean: 4825.185
+                  cubic_mean: 4825.184999999999
                   percentile:
                     - 95.0
                     - 4825.185
